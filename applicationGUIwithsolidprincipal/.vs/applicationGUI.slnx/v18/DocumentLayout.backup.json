@@ -1,0 +1,504 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Temp\\OOP_lab\\applicationGUIwithsolidprincipal\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{91C8905D-C6FB-47C8-9145-19E2B5475BCA}|applicationGUI.csproj|E:\\Temp\\OOP_lab\\applicationGUIwithsolidprincipal\\icustomerdl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91C8905D-C6FB-47C8-9145-19E2B5475BCA}|applicationGUI.csproj|solutionrelative:icustomerdl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91C8905D-C6FB-47C8-9145-19E2B5475BCA}|applicationGUI.csproj|E:\\Temp\\OOP_lab\\applicationGUIwithsolidprincipal\\baseuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91C8905D-C6FB-47C8-9145-19E2B5475BCA}|applicationGUI.csproj|solutionrelative:baseuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91C8905D-C6FB-47C8-9145-19E2B5475BCA}|applicationGUI.csproj|E:\\Temp\\OOP_lab\\applicationGUIwithsolidprincipal\\adminbl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91C8905D-C6FB-47C8-9145-19E2B5475BCA}|applicationGUI.csproj|solutionrelative:adminbl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91C8905D-C6FB-47C8-9145-19E2B5475BCA}|applicationGUI.csproj|E:\\Temp\\OOP_lab\\applicationGUIwithsolidprincipal\\admindlfile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91C8905D-C6FB-47C8-9145-19E2B5475BCA}|applicationGUI.csproj|solutionrelative:admindlfile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91C8905D-C6FB-47C8-9145-19E2B5475BCA}|applicationGUI.csproj|E:\\Temp\\OOP_lab\\applicationGUIwithsolidprincipal\\customerdashboardform \u00B7 .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91C8905D-C6FB-47C8-9145-19E2B5475BCA}|applicationGUI.csproj|solutionrelative:customerdashboardform \u00B7 .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91C8905D-C6FB-47C8-9145-19E2B5475BCA}|applicationGUI.csproj|E:\\Temp\\OOP_lab\\applicationGUIwithsolidprincipal\\customerdashboardform \u00B7 .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{91C8905D-C6FB-47C8-9145-19E2B5475BCA}|applicationGUI.csproj|solutionrelative:customerdashboardform \u00B7 .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91C8905D-C6FB-47C8-9145-19E2B5475BCA}|applicationGUI.csproj|E:\\Temp\\OOP_lab\\applicationGUIwithsolidprincipal\\cheeziousbaseform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91C8905D-C6FB-47C8-9145-19E2B5475BCA}|applicationGUI.csproj|solutionrelative:cheeziousbaseform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91C8905D-C6FB-47C8-9145-19E2B5475BCA}|applicationGUI.csproj|E:\\Temp\\OOP_lab\\applicationGUIwithsolidprincipal\\cheeziousbaseform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{91C8905D-C6FB-47C8-9145-19E2B5475BCA}|applicationGUI.csproj|solutionrelative:cheeziousbaseform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91C8905D-C6FB-47C8-9145-19E2B5475BCA}|applicationGUI.csproj|E:\\Temp\\OOP_lab\\applicationGUIwithsolidprincipal\\customerportalform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{91C8905D-C6FB-47C8-9145-19E2B5475BCA}|applicationGUI.csproj|solutionrelative:customerportalform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91C8905D-C6FB-47C8-9145-19E2B5475BCA}|applicationGUI.csproj|E:\\Temp\\OOP_lab\\applicationGUIwithsolidprincipal\\customerbl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91C8905D-C6FB-47C8-9145-19E2B5475BCA}|applicationGUI.csproj|solutionrelative:customerbl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91C8905D-C6FB-47C8-9145-19E2B5475BCA}|applicationGUI.csproj|e:\\temp\\oop_lab\\applicationguiwithsolidprincipal\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91C8905D-C6FB-47C8-9145-19E2B5475BCA}|applicationGUI.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91C8905D-C6FB-47C8-9145-19E2B5475BCA}|applicationGUI.csproj|E:\\Temp\\OOP_lab\\applicationGUIwithsolidprincipal\\managerdlfile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91C8905D-C6FB-47C8-9145-19E2B5475BCA}|applicationGUI.csproj|solutionrelative:managerdlfile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91C8905D-C6FB-47C8-9145-19E2B5475BCA}|applicationGUI.csproj|E:\\Temp\\OOP_lab\\applicationGUIwithsolidprincipal\\managerbl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91C8905D-C6FB-47C8-9145-19E2B5475BCA}|applicationGUI.csproj|solutionrelative:managerbl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91C8905D-C6FB-47C8-9145-19E2B5475BCA}|applicationGUI.csproj|E:\\Temp\\OOP_lab\\applicationGUIwithsolidprincipal\\imanagerdl iadmindl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91C8905D-C6FB-47C8-9145-19E2B5475BCA}|applicationGUI.csproj|solutionrelative:imanagerdl iadmindl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91C8905D-C6FB-47C8-9145-19E2B5475BCA}|applicationGUI.csproj|E:\\Temp\\OOP_lab\\applicationGUIwithsolidprincipal\\databasehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91C8905D-C6FB-47C8-9145-19E2B5475BCA}|applicationGUI.csproj|solutionrelative:databasehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91C8905D-C6FB-47C8-9145-19E2B5475BCA}|applicationGUI.csproj|E:\\Temp\\OOP_lab\\applicationGUIwithsolidprincipal\\customerdlfile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91C8905D-C6FB-47C8-9145-19E2B5475BCA}|applicationGUI.csproj|solutionrelative:customerdlfile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91C8905D-C6FB-47C8-9145-19E2B5475BCA}|applicationGUI.csproj|E:\\Temp\\OOP_lab\\applicationGUIwithsolidprincipal\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91C8905D-C6FB-47C8-9145-19E2B5475BCA}|applicationGUI.csproj|solutionrelative:cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91C8905D-C6FB-47C8-9145-19E2B5475BCA}|applicationGUI.csproj|E:\\Temp\\OOP_lab\\applicationGUIwithsolidprincipal\\themehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91C8905D-C6FB-47C8-9145-19E2B5475BCA}|applicationGUI.csproj|solutionrelative:themehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91C8905D-C6FB-47C8-9145-19E2B5475BCA}|applicationGUI.csproj|E:\\Temp\\OOP_lab\\applicationGUIwithsolidprincipal\\managerforms.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91C8905D-C6FB-47C8-9145-19E2B5475BCA}|applicationGUI.csproj|solutionrelative:managerforms.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91C8905D-C6FB-47C8-9145-19E2B5475BCA}|applicationGUI.csproj|E:\\Temp\\OOP_lab\\applicationGUIwithsolidprincipal\\managerforms.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{91C8905D-C6FB-47C8-9145-19E2B5475BCA}|applicationGUI.csproj|solutionrelative:managerforms.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91C8905D-C6FB-47C8-9145-19E2B5475BCA}|applicationGUI.csproj|E:\\Temp\\OOP_lab\\applicationGUIwithsolidprincipal\\customersignupform \u00B7.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{91C8905D-C6FB-47C8-9145-19E2B5475BCA}|applicationGUI.csproj|solutionrelative:customersignupform \u00B7.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91C8905D-C6FB-47C8-9145-19E2B5475BCA}|applicationGUI.csproj|E:\\Temp\\OOP_lab\\applicationGUIwithsolidprincipal\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91C8905D-C6FB-47C8-9145-19E2B5475BCA}|applicationGUI.csproj|solutionrelative:mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91C8905D-C6FB-47C8-9145-19E2B5475BCA}|applicationGUI.csproj|E:\\Temp\\OOP_lab\\applicationGUIwithsolidprincipal\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{91C8905D-C6FB-47C8-9145-19E2B5475BCA}|applicationGUI.csproj|solutionrelative:mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91C8905D-C6FB-47C8-9145-19E2B5475BCA}|applicationGUI.csproj|E:\\Temp\\OOP_lab\\applicationGUIwithsolidprincipal\\customersignupform \u00B7.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91C8905D-C6FB-47C8-9145-19E2B5475BCA}|applicationGUI.csproj|solutionrelative:customersignupform \u00B7.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91C8905D-C6FB-47C8-9145-19E2B5475BCA}|applicationGUI.csproj|E:\\Temp\\OOP_lab\\applicationGUIwithsolidprincipal\\customersigninform .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91C8905D-C6FB-47C8-9145-19E2B5475BCA}|applicationGUI.csproj|solutionrelative:customersigninform .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91C8905D-C6FB-47C8-9145-19E2B5475BCA}|applicationGUI.csproj|E:\\Temp\\OOP_lab\\applicationGUIwithsolidprincipal\\customersigninform .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{91C8905D-C6FB-47C8-9145-19E2B5475BCA}|applicationGUI.csproj|solutionrelative:customersigninform .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91C8905D-C6FB-47C8-9145-19E2B5475BCA}|applicationGUI.csproj|E:\\Temp\\OOP_lab\\applicationGUIwithsolidprincipal\\customerportalform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91C8905D-C6FB-47C8-9145-19E2B5475BCA}|applicationGUI.csproj|solutionrelative:customerportalform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91C8905D-C6FB-47C8-9145-19E2B5475BCA}|applicationGUI.csproj|E:\\Temp\\OOP_lab\\applicationGUIwithsolidprincipal\\adminforms .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91C8905D-C6FB-47C8-9145-19E2B5475BCA}|applicationGUI.csproj|solutionrelative:adminforms .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91C8905D-C6FB-47C8-9145-19E2B5475BCA}|applicationGUI.csproj|E:\\Temp\\OOP_lab\\applicationGUIwithsolidprincipal\\adminforms .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{91C8905D-C6FB-47C8-9145-19E2B5475BCA}|applicationGUI.csproj|solutionrelative:adminforms .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91C8905D-C6FB-47C8-9145-19E2B5475BCA}|applicationGUI.csproj|E:\\Temp\\OOP_lab\\applicationGUIwithsolidprincipal\\customerdashboardform \u00B7 .resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{91C8905D-C6FB-47C8-9145-19E2B5475BCA}|applicationGUI.csproj|solutionrelative:customerdashboardform \u00B7 .resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Customerdashboardform \u00B7 .cs [Design]",
+              "DocumentMoniker": "E:\\Temp\\OOP_lab\\applicationGUIwithsolidprincipal\\Customerdashboardform \u00B7 .cs",
+              "RelativeDocumentMoniker": "Customerdashboardform \u00B7 .cs",
+              "ToolTip": "E:\\Temp\\OOP_lab\\applicationGUIwithsolidprincipal\\Customerdashboardform \u00B7 .cs [Design]",
+              "RelativeToolTip": "Customerdashboardform \u00B7 .cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T07:46:29.076Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Customerdashboardform \u00B7 .cs",
+              "DocumentMoniker": "E:\\Temp\\OOP_lab\\applicationGUIwithsolidprincipal\\Customerdashboardform \u00B7 .cs",
+              "RelativeDocumentMoniker": "Customerdashboardform \u00B7 .cs",
+              "ToolTip": "E:\\Temp\\OOP_lab\\applicationGUIwithsolidprincipal\\Customerdashboardform \u00B7 .cs",
+              "RelativeToolTip": "Customerdashboardform \u00B7 .cs",
+              "ViewState": "AgIAANIAAAAAAAAAAAAYwD4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T07:19:24.334Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AdminBL.cs",
+              "DocumentMoniker": "E:\\Temp\\OOP_lab\\applicationGUIwithsolidprincipal\\AdminBL.cs",
+              "RelativeDocumentMoniker": "AdminBL.cs",
+              "ToolTip": "E:\\Temp\\OOP_lab\\applicationGUIwithsolidprincipal\\AdminBL.cs",
+              "RelativeToolTip": "AdminBL.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAgwCkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T07:14:01.421Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Icustomerdl.cs",
+              "DocumentMoniker": "E:\\Temp\\OOP_lab\\applicationGUIwithsolidprincipal\\Icustomerdl.cs",
+              "RelativeDocumentMoniker": "Icustomerdl.cs",
+              "ToolTip": "E:\\Temp\\OOP_lab\\applicationGUIwithsolidprincipal\\Icustomerdl.cs",
+              "RelativeToolTip": "Icustomerdl.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T04:50:12.723Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Admindlfile.cs",
+              "DocumentMoniker": "E:\\Temp\\OOP_lab\\applicationGUIwithsolidprincipal\\Admindlfile.cs",
+              "RelativeDocumentMoniker": "Admindlfile.cs",
+              "ToolTip": "E:\\Temp\\OOP_lab\\applicationGUIwithsolidprincipal\\Admindlfile.cs",
+              "RelativeToolTip": "Admindlfile.cs",
+              "ViewState": "AgIAAFMAAAAAAAAAAAAswFMAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T07:13:48.042Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Baseuser.cs",
+              "DocumentMoniker": "E:\\Temp\\OOP_lab\\applicationGUIwithsolidprincipal\\Baseuser.cs",
+              "RelativeDocumentMoniker": "Baseuser.cs",
+              "ToolTip": "E:\\Temp\\OOP_lab\\applicationGUIwithsolidprincipal\\Baseuser.cs",
+              "RelativeToolTip": "Baseuser.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAzwDYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T04:49:41.007Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Cheeziousbaseform.cs",
+              "DocumentMoniker": "E:\\Temp\\OOP_lab\\applicationGUIwithsolidprincipal\\Cheeziousbaseform.cs",
+              "RelativeDocumentMoniker": "Cheeziousbaseform.cs",
+              "ToolTip": "E:\\Temp\\OOP_lab\\applicationGUIwithsolidprincipal\\Cheeziousbaseform.cs",
+              "RelativeToolTip": "Cheeziousbaseform.cs",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAgwHcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T07:17:46.613Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Cheeziousbaseform.cs [Design]",
+              "DocumentMoniker": "E:\\Temp\\OOP_lab\\applicationGUIwithsolidprincipal\\Cheeziousbaseform.cs",
+              "RelativeDocumentMoniker": "Cheeziousbaseform.cs",
+              "ToolTip": "E:\\Temp\\OOP_lab\\applicationGUIwithsolidprincipal\\Cheeziousbaseform.cs [Design]",
+              "RelativeToolTip": "Cheeziousbaseform.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T06:14:32.109Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Customerportalform.cs [Design]",
+              "DocumentMoniker": "E:\\Temp\\OOP_lab\\applicationGUIwithsolidprincipal\\Customerportalform.cs",
+              "RelativeDocumentMoniker": "Customerportalform.cs",
+              "ToolTip": "E:\\Temp\\OOP_lab\\applicationGUIwithsolidprincipal\\Customerportalform.cs [Design]",
+              "RelativeToolTip": "Customerportalform.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T07:48:40.211Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CustomerBL.cs",
+              "DocumentMoniker": "E:\\Temp\\OOP_lab\\applicationGUIwithsolidprincipal\\CustomerBL.cs",
+              "RelativeDocumentMoniker": "CustomerBL.cs",
+              "ToolTip": "E:\\Temp\\OOP_lab\\applicationGUIwithsolidprincipal\\CustomerBL.cs",
+              "RelativeToolTip": "CustomerBL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T07:15:32.346Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\Temp\\OOP_lab\\applicationGUIwithsolidprincipal\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "E:\\Temp\\OOP_lab\\applicationGUIwithsolidprincipal\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T07:15:57.931Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "DatabaseHelper.cs",
+              "DocumentMoniker": "E:\\Temp\\OOP_lab\\applicationGUIwithsolidprincipal\\DatabaseHelper.cs",
+              "RelativeDocumentMoniker": "DatabaseHelper.cs",
+              "ToolTip": "E:\\Temp\\OOP_lab\\applicationGUIwithsolidprincipal\\DatabaseHelper.cs",
+              "RelativeToolTip": "DatabaseHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T07:13:37.603Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Customerdlfile.cs",
+              "DocumentMoniker": "E:\\Temp\\OOP_lab\\applicationGUIwithsolidprincipal\\Customerdlfile.cs",
+              "RelativeDocumentMoniker": "Customerdlfile.cs",
+              "ToolTip": "E:\\Temp\\OOP_lab\\applicationGUIwithsolidprincipal\\Customerdlfile.cs",
+              "RelativeToolTip": "Customerdlfile.cs",
+              "ViewState": "AgIAAFcAAAAAAAAAAAAowD4AAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T07:15:25.186Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "CartItem.cs",
+              "DocumentMoniker": "E:\\Temp\\OOP_lab\\applicationGUIwithsolidprincipal\\CartItem.cs",
+              "RelativeDocumentMoniker": "CartItem.cs",
+              "ToolTip": "E:\\Temp\\OOP_lab\\applicationGUIwithsolidprincipal\\CartItem.cs",
+              "RelativeToolTip": "CartItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T07:40:28.447Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Imanagerdl iadmindl.cs",
+              "DocumentMoniker": "E:\\Temp\\OOP_lab\\applicationGUIwithsolidprincipal\\Imanagerdl iadmindl.cs",
+              "RelativeDocumentMoniker": "Imanagerdl iadmindl.cs",
+              "ToolTip": "E:\\Temp\\OOP_lab\\applicationGUIwithsolidprincipal\\Imanagerdl iadmindl.cs",
+              "RelativeToolTip": "Imanagerdl iadmindl.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T04:50:43.089Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ManagerBL.cs",
+              "DocumentMoniker": "E:\\Temp\\OOP_lab\\applicationGUIwithsolidprincipal\\ManagerBL.cs",
+              "RelativeDocumentMoniker": "ManagerBL.cs",
+              "ToolTip": "E:\\Temp\\OOP_lab\\applicationGUIwithsolidprincipal\\ManagerBL.cs",
+              "RelativeToolTip": "ManagerBL.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAsAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T07:14:17.869Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Managerdlfile.cs",
+              "DocumentMoniker": "E:\\Temp\\OOP_lab\\applicationGUIwithsolidprincipal\\Managerdlfile.cs",
+              "RelativeDocumentMoniker": "Managerdlfile.cs",
+              "ToolTip": "E:\\Temp\\OOP_lab\\applicationGUIwithsolidprincipal\\Managerdlfile.cs",
+              "RelativeToolTip": "Managerdlfile.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAYwA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T07:14:10.653Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ThemeHelper.cs",
+              "DocumentMoniker": "E:\\Temp\\OOP_lab\\applicationGUIwithsolidprincipal\\ThemeHelper.cs",
+              "RelativeDocumentMoniker": "ThemeHelper.cs",
+              "ToolTip": "E:\\Temp\\OOP_lab\\applicationGUIwithsolidprincipal\\ThemeHelper.cs",
+              "RelativeToolTip": "ThemeHelper.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAQwFUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T07:17:01.892Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Managerforms.cs",
+              "DocumentMoniker": "E:\\Temp\\OOP_lab\\applicationGUIwithsolidprincipal\\Managerforms.cs",
+              "RelativeDocumentMoniker": "Managerforms.cs",
+              "ToolTip": "E:\\Temp\\OOP_lab\\applicationGUIwithsolidprincipal\\Managerforms.cs",
+              "RelativeToolTip": "Managerforms.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T07:19:48.327Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Managerforms.cs [Design]",
+              "DocumentMoniker": "E:\\Temp\\OOP_lab\\applicationGUIwithsolidprincipal\\Managerforms.cs",
+              "RelativeDocumentMoniker": "Managerforms.cs",
+              "ToolTip": "E:\\Temp\\OOP_lab\\applicationGUIwithsolidprincipal\\Managerforms.cs [Design]",
+              "RelativeToolTip": "Managerforms.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T07:50:40.436Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Customersignupform \u00B7.cs [Design]",
+              "DocumentMoniker": "E:\\Temp\\OOP_lab\\applicationGUIwithsolidprincipal\\Customersignupform \u00B7.cs",
+              "RelativeDocumentMoniker": "Customersignupform \u00B7.cs",
+              "ToolTip": "E:\\Temp\\OOP_lab\\applicationGUIwithsolidprincipal\\Customersignupform \u00B7.cs [Design]",
+              "RelativeToolTip": "Customersignupform \u00B7.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T07:49:17.954Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Mainform.cs",
+              "DocumentMoniker": "E:\\Temp\\OOP_lab\\applicationGUIwithsolidprincipal\\Mainform.cs",
+              "RelativeDocumentMoniker": "Mainform.cs",
+              "ToolTip": "E:\\Temp\\OOP_lab\\applicationGUIwithsolidprincipal\\Mainform.cs",
+              "RelativeToolTip": "Mainform.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAD4v28AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T07:18:14.991Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Mainform.cs [Design]",
+              "DocumentMoniker": "E:\\Temp\\OOP_lab\\applicationGUIwithsolidprincipal\\Mainform.cs",
+              "RelativeDocumentMoniker": "Mainform.cs",
+              "ToolTip": "E:\\Temp\\OOP_lab\\applicationGUIwithsolidprincipal\\Mainform.cs [Design]",
+              "RelativeToolTip": "Mainform.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T07:20:52.667Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Customersignupform \u00B7.cs",
+              "DocumentMoniker": "E:\\Temp\\OOP_lab\\applicationGUIwithsolidprincipal\\Customersignupform \u00B7.cs",
+              "RelativeDocumentMoniker": "Customersignupform \u00B7.cs",
+              "ToolTip": "E:\\Temp\\OOP_lab\\applicationGUIwithsolidprincipal\\Customersignupform \u00B7.cs",
+              "RelativeToolTip": "Customersignupform \u00B7.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T07:18:59.967Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Customersigninform .cs",
+              "DocumentMoniker": "E:\\Temp\\OOP_lab\\applicationGUIwithsolidprincipal\\Customersigninform .cs",
+              "RelativeDocumentMoniker": "Customersigninform .cs",
+              "ToolTip": "E:\\Temp\\OOP_lab\\applicationGUIwithsolidprincipal\\Customersigninform .cs",
+              "RelativeToolTip": "Customersigninform .cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAG8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T07:42:31.278Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Customersigninform .cs [Design]",
+              "DocumentMoniker": "E:\\Temp\\OOP_lab\\applicationGUIwithsolidprincipal\\Customersigninform .cs",
+              "RelativeDocumentMoniker": "Customersigninform .cs",
+              "ToolTip": "E:\\Temp\\OOP_lab\\applicationGUIwithsolidprincipal\\Customersigninform .cs [Design]",
+              "RelativeToolTip": "Customersigninform .cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T07:49:04.296Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Customerportalform.cs",
+              "DocumentMoniker": "E:\\Temp\\OOP_lab\\applicationGUIwithsolidprincipal\\Customerportalform.cs",
+              "RelativeDocumentMoniker": "Customerportalform.cs",
+              "ToolTip": "E:\\Temp\\OOP_lab\\applicationGUIwithsolidprincipal\\Customerportalform.cs",
+              "RelativeToolTip": "Customerportalform.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAE8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T07:18:35.942Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Adminforms .cs",
+              "DocumentMoniker": "E:\\Temp\\OOP_lab\\applicationGUIwithsolidprincipal\\Adminforms .cs",
+              "RelativeDocumentMoniker": "Adminforms .cs",
+              "ToolTip": "E:\\Temp\\OOP_lab\\applicationGUIwithsolidprincipal\\Adminforms .cs",
+              "RelativeToolTip": "Adminforms .cs",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAYwEkBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T07:20:21.464Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Adminforms .cs [Design]",
+              "DocumentMoniker": "E:\\Temp\\OOP_lab\\applicationGUIwithsolidprincipal\\Adminforms .cs",
+              "RelativeDocumentMoniker": "Adminforms .cs",
+              "ToolTip": "E:\\Temp\\OOP_lab\\applicationGUIwithsolidprincipal\\Adminforms .cs [Design]",
+              "RelativeToolTip": "Adminforms .cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T07:31:58.06Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Customerdashboardform \u00B7 .resx",
+              "DocumentMoniker": "E:\\Temp\\OOP_lab\\applicationGUIwithsolidprincipal\\Customerdashboardform \u00B7 .resx",
+              "RelativeDocumentMoniker": "Customerdashboardform \u00B7 .resx",
+              "ToolTip": "E:\\Temp\\OOP_lab\\applicationGUIwithsolidprincipal\\Customerdashboardform \u00B7 .resx",
+              "RelativeToolTip": "Customerdashboardform \u00B7 .resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2026-05-06T07:48:33.809Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
